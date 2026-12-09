@@ -224,7 +224,7 @@ npm run dev                # http://localhost:3000  (health check: /health)
 ```bash
 cd frontend
 npm install
-npm run dev                # http://localhost:9000
+npm run dev                # address is printed by Quasar (port 9000 by default)
 ```
 
 ### Tests

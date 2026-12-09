@@ -224,7 +224,7 @@ npm run dev                # http://localhost:3000  (cek kesehatan: /health)
 ```bash
 cd frontend
 npm install
-npm run dev                # http://localhost:9000
+npm run dev                # alamat dicetak oleh Quasar (port 9000 secara bawaan)
 ```
 
 ### Tes
